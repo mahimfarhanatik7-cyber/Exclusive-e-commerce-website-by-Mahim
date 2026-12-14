@@ -1,19 +1,32 @@
+import BestSelling from "@/components/home/BestSelling";
+import BrowseCategories from "@/components/home/BrowseCategories";
+import CategorySidebar from "@/components/home/CategorySidebar";
+import ExploreProducts from "@/components/home/ExploreProducts";
+import FlashSales from "@/components/home/FlashSales";
+import HeroSlider from "@/components/home/HeroSlider";
+import MusicBanner from "@/components/home/MusicBanner";
+import NewArrival from "@/components/home/NewArrival";
+import Services from "@/components/home/Services";
+
 export default function Home() {
   return (
-    <div className="container-x py-10">
-      <h1 className="font-heading text-heading-48 font-semibold">
-        Inter Heading 48
-      </h1>
-      <p className="text-title-16 text-text-gray mt-2">
-        Poppins Title 16, ধূসর রঙ
-      </p>
-      <div className="mt-6 flex gap-4">
-        <button className="bg-red hover:bg-red-hover text-text-light text-title-16 rounded px-12 py-4">
-          Red Button
-        </button>
-        <div className="bg-secondary shadow-soft rounded p-6">shadow-soft</div>
-        <div className="bg-primary shadow-strong rounded p-6">shadow-strong</div>
-      </div>
+    <div>
+      <section className="container-x">
+        <div className="flex flex-col lg:flex-row">
+          <CategorySidebar />
+          <div className="min-w-0 flex-1 pb-6 lg:pt-10 lg:pb-0 lg:pl-11">
+            <HeroSlider />
+          </div>
+        </div>
+      </section>
+
+      <FlashSales />
+      <BrowseCategories />
+      <BestSelling />
+      <MusicBanner />
+      <ExploreProducts />
+      <NewArrival />
+      <Services />
     </div>
   );
 }

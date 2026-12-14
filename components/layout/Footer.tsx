@@ -41,7 +41,7 @@ export default function Footer() {
       <ScrollToTop />
 
       <div className="container-x pt-10 pb-10 md:pt-20 md:pb-[60px]">
-        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-5 lg:gap-6 wide:grid-cols-[304px_262px_210px_196px_198px] wide:gap-0">
+        <div className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-6 xl:grid-cols-[1.2fr_1.2fr_1fr_1fr_1.1fr] wide:grid-cols-[304px_262px_210px_196px_198px] wide:gap-0">
           {/* Exclusive / Subscribe */}
           <div className="flex flex-col gap-6">
             <p className="font-heading text-heading-24 font-bold tracking-[0.03em]">
@@ -103,7 +103,7 @@ export default function Footer() {
           {/* Download App */}
           <div>
             <h3 className={headingClass}>Download App</h3>
-            <p className="text-title-12 -mt-0 font-medium text-text-light/70">
+            <p className="text-title-12 font-medium text-text-light/70">
               Save $3 with App New User Only
             </p>
             <div className="mt-2.5 flex gap-2.5">
